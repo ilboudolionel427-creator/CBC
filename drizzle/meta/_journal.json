@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1768856381698,
+      "tag": "0000_hot_penance",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1768856503355,
+      "tag": "0001_romantic_pretty_boy",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1768862951470,
+      "tag": "0002_ambiguous_mandrill",
+      "breakpoints": true
+    }
+  ]
+}
